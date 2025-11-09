@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">DroidBread</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label"></string>-->
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="textintro">Menu</string>
+    <string name="Roti_tawars">Roti tawar untuk \n\nolesan selai yang manis</string>
+    <string name="Roti_panjangs">Roti untuk teman Teh \n\ndi pagi hari</string>
+    <string name="Roti_isis">Roti dengan berbagai \n\nisian yang memikat hati</string>
+    <string name="Roti_tawar_order_message">Kamu memesan Roti tawar.</string>
+    <string name="Roti_panjang_order_message">Kamu memesan Roti panjang.</string>
+    <string name="Roti_isi_order_message">Kamu memesan Roti isi.</string>
+    <string name="cart_tawar">Roti Tawar 15K</string>
+    <string name="cart_panjang">Baguette 10K</string>
+    <string name="cart_isi">Roti isi 20K</string>
+    <string name="todo">TODO</string>
+    <string name="textview">TextView</string>
+    <string name="roti_isi">Roti Isi</string>
+    <string name="roti_tawar">Roti Tawar</string>
+    <string name="baguette">Baguette</string>
+    <string name="pesan">Pesan</string>
+    <string name="_20_k">20 K</string>
+    <string name="_15_k">15 K</string>
+    <string name="_10_k">10 K</string>
+    <string name="pesan2">Pesan</string>
+    <string name="pesan3">pesan</string>
+    <string name="pesan1">Pesan</string>
+    <string name="password">password</string>
+    <string name="email">username</string>
+    <string name="login">login</string>
+    <string name="Pesan"><![CDATA[<Pesan>]]></string>
+    <string name="klik_disini"><![CDATA[<Klik disini>]]></string>
+    <string name="my_cart_to_checkout">My Cart to Checkout</string>
+    <string name="kembali"><![CDATA[<Kembali>]]></string>
+    <string name="tambahkan_catatan_untuk_penjual">Tambahkan catatan untuk penjual...</string>
+    <string name="checkout"><![CDATA[<Checkout>]]></string>
+</resources>

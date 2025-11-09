@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_content_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:contextClickable="false"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    >
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/nav_host_fragment_content_main"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:defaultNavHost="true"
+        app:navGraph="@navigation/nav_graph"
+        />
+
+    <TextView
+        android:id="@+id/droidbread"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="casual"
+        android:text="@string/textintro"
+        android:textColor="#121212"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Baris 1: Roti Panjang / Baguette -->
+    <ImageView
+        android:id="@+id/Roti_panjang"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="24dp"
+        android:contentDescription="@string/Roti_panjangs"
+        android:onClick="Roti_panjang_order_message"
+        android:src="@drawable/roti1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/droidbread" />
+
+    <TextView
+        android:id="@+id/title_roti_panjang"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:fontFamily="cursive"
+        android:text="@string/baguette"
+        android:textColor="#A1887F"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toStartOf="@+id/price_roti_panjang"
+        app:layout_constraintStart_toEndOf="@+id/Roti_panjang"
+        app:layout_constraintTop_toTopOf="@+id/Roti_panjang" />
+
+    <TextView
+        android:id="@+id/desc_roti_panjang"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="serif-monospace"
+        android:text="@string/Roti_panjangs"
+        android:textColor="#090909"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/title_roti_panjang"
+        app:layout_constraintStart_toStartOf="@+id/title_roti_panjang"
+        app:layout_constraintTop_toBottomOf="@+id/title_roti_panjang" />
+
+    <TextView
+        android:id="@+id/price_roti_panjang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_20_k"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/title_roti_panjang" />
+
+    <!-- Baris 2: Roti Tawar -->
+    <ImageView
+        android:id="@+id/Roti_tawar"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="24dp"
+        android:contentDescription="@string/Roti_tawars"
+        android:onClick="Roti_tawar_order_message"
+        android:src="@drawable/roti2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Roti_panjang" />
+
+    <TextView
+        android:id="@+id/title_roti_tawar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:fontFamily="cursive"
+        android:text="@string/roti_tawar"
+        android:textColor="#A1887F"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toStartOf="@+id/price_roti_tawar"
+        app:layout_constraintStart_toEndOf="@+id/Roti_tawar"
+        app:layout_constraintTop_toTopOf="@+id/Roti_tawar" />
+
+    <TextView
+        android:id="@+id/desc_roti_tawar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="serif-monospace"
+        android:text="@string/Roti_tawars"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/title_roti_tawar"
+        app:layout_constraintStart_toStartOf="@+id/title_roti_tawar"
+        app:layout_constraintTop_toBottomOf="@+id/title_roti_tawar" />
+
+    <TextView
+        android:id="@+id/price_roti_tawar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_15_k"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/title_roti_tawar" />
+
+
+    <!-- Baris 3: Roti Isi -->
+    <ImageView
+        android:id="@+id/Roti_isi"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="24dp"
+        android:contentDescription="@string/Roti_isis"
+        android:onClick="Roti_isi_order_message"
+        android:src="@drawable/roti3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Roti_tawar" />
+
+    <TextView
+        android:id="@+id/title_roti_isi"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:fontFamily="cursive"
+        android:text="@string/roti_isi"
+        android:textColor="#A1887F"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toStartOf="@+id/price_roti_isi"
+        app:layout_constraintStart_toEndOf="@+id/Roti_isi"
+        app:layout_constraintTop_toTopOf="@+id/Roti_isi" />
+
+    <TextView
+        android:id="@+id/desc_roti_isi"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="serif-monospace"
+        android:text="@string/Roti_isis"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/title_roti_isi"
+        app:layout_constraintStart_toStartOf="@+id/title_roti_isi"
+        app:layout_constraintTop_toBottomOf="@+id/title_roti_isi" />
+
+    <TextView
+        android:id="@+id/price_roti_isi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_10_k"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/title_roti_isi" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
